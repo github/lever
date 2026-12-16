@@ -1,6 +1,5 @@
 ---
 name: steer-once
-user-invocable: false
 description: >-
   Turn a correction you keep repeating into a durable fix: mine your
   corrections, classify them, choose the cheapest layer that would have
@@ -10,6 +9,8 @@ description: >-
   `/lever steer` or an explicit ask ("mine my corrections", "why do I keep
   telling you X", "didn't I give you a skill for this"), or when prompt-mirror
   reports the same correction class in 3+ sessions and you say go.
+metadata:
+  user-invocable: "false"
 ---
 
 # steer-once

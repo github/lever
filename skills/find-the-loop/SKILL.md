@@ -1,6 +1,5 @@
 ---
 name: find-the-loop
-user-invocable: false
 description: >-
   Before iterating on a speedup or quality problem, build the feedback loop
   first and write it down as a Loop Card that names the outcome, the instrument
@@ -11,6 +10,8 @@ description: >-
   twice, the agent said "please try it" without running it, someone claims a
   win from one run, or the human is acting as the instrument. Not for one-shot
   fixes that existing tests already prove.
+metadata:
+  user-invocable: "false"
 ---
 
 # Find the loop
