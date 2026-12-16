@@ -10,6 +10,8 @@ description: >-
   `/lever steer` or an explicit ask ("mine my corrections", "why do I keep
   telling you X", "didn't I give you a skill for this"), or when prompt-mirror
   reports the same correction class in 3+ sessions and you say go.
+metadata:
+  com.github.copilot.user-invocable: "false"
 ---
 
 # steer-once

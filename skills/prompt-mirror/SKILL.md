@@ -2,6 +2,8 @@
 name: prompt-mirror
 user-invocable: false
 description: Mine your own local Copilot session history and return a scorecard of how you direct agents, plus three suggestions illustrated with your own before/after messages. It reads your private history, so it runs only on `/lever mirror` or an explicit ask ("how am I prompting?", "coach me", "mine my sessions", "what do I keep repeating?", a weekly self-retro).
+metadata:
+  com.github.copilot.user-invocable: "false"
 ---
 
 # prompt-mirror

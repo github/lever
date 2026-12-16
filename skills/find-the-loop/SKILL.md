@@ -11,6 +11,8 @@ description: >-
   twice, the agent said "please try it" without running it, someone claims a
   win from one run, or the human is acting as the instrument. Not for one-shot
   fixes that existing tests already prove.
+metadata:
+  com.github.copilot.user-invocable: "false"
 ---
 
 # Find the loop
