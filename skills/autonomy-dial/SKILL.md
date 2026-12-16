@@ -1,8 +1,9 @@
 ---
 name: autonomy-dial
+user-invocable: false
 description: Resolves how far an agent may take a change, from L0 propose to L5 release. It reads the repo's real GitHub rules (rulesets, branch protection, CODEOWNERS, merge queue) and `.github/lever.yml`, applies per-path and per-class limits, records every grant verbatim with its source and expiry, and exposes a `may_merge` check that delivery skills call before landing anything. Use when a delivery skill or automation starts, when creating an automation, before any merge or enqueue, or when the user says "merge", "ship it", "land it", "then merge", "hand off", "do not merge", "freeze" or "you can merge X".
 metadata:
-  user-invocable: "false"
+  com.github.copilot.user-invocable: "false"
 ---
 
 # Autonomy dial
